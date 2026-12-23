@@ -35,7 +35,9 @@ ignore = [
     "E101", # indentation contains mixed spaces and tabs
     "E501", # line too long
     "W191", # indentation contains tabs
-    "RUF001", # ambiguous unicode character in a string
+    "RUF001", # ambiguous unicode character in a string: the Arabic texts
+    "RUF002", # and in a docstring
+    "RUF003", # and in a comment
     "RUF012", # mutable class attributes
 ]
 typing-modules = ["frappe.types.DF"]

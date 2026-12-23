@@ -80,6 +80,6 @@ The tests run against a small copy of the API on your own machine and send nothi
 
 - [What the integration does](https://arabybot.com/integrations/erpnext)
 - [ArabyBot's API](https://arabybot.com/developers)
-- [Report a security problem](https://github.com/arabybot/.github/blob/main/SECURITY.md), or write to support@arabybot.com
+- Questions, or a security problem: support@arabybot.com
 
 MIT license. ArabyBot is not affiliated with Frappe Technologies. ERPNext and Frappe are its trademarks.
