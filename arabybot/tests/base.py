@@ -72,7 +72,14 @@ class MessageTestCase(TestCase):
 		self.old_base = frappe.conf.get("arabybot_api_base")
 		frappe.conf.arabybot_api_base = self.api.address
 		self.addCleanup(lambda: frappe.conf.update({"arabybot_api_base": self.old_base}))
-		for doctype in ("ArabyBot Message", "ArabyBot Rule", "ArabyBot Template", INVOICE):
+		for doctype in (
+			"ArabyBot Message",
+			"ArabyBot Rule",
+			"ArabyBot Rule Condition",
+			"ArabyBot Rule Value",
+			"ArabyBot Template",
+			INVOICE,
+		):
 			frappe.db.delete(doctype)
 		frappe.clear_cache()  # the rules of the test before have the same names
 		self.settings = frappe.get_doc("ArabyBot Settings")

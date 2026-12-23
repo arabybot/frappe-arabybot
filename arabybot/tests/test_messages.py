@@ -344,6 +344,7 @@ class TestMessages(MessageTestCase):
 		rule, invoice = self.rule(), self.invoice()
 		self.assertTrue(has_app_permission())
 		frappe.set_user("Guest")
+		in_test, frappe.flags.in_test = frappe.flags.in_test, False  # version 15 lets every test pass
 		try:
 			self.assertFalse(has_app_permission())
 			with self.assertRaises(frappe.PermissionError):
@@ -355,6 +356,7 @@ class TestMessages(MessageTestCase):
 			with self.assertRaises(frappe.PermissionError):
 				self.settings.connect()
 		finally:
+			frappe.flags.in_test = in_test
 			frappe.set_user("Administrator")
 		self.assertEqual(self.api.sent, [])
 
