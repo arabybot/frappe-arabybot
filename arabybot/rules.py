@@ -21,7 +21,12 @@ OPERATORS = ("=", "!=", ">", ">=", "<", "<=")
 
 def on_event(doc, method: str | None = None):
 	"""Called for every document of the site, so it leaves at once when no rule is about this one."""
-	if frappe.flags.in_install or frappe.flags.in_migrate or frappe.flags.in_patch or frappe.flags.in_uninstall:
+	if (
+		frappe.flags.in_install
+		or frappe.flags.in_migrate
+		or frappe.flags.in_patch
+		or frappe.flags.in_uninstall
+	):
 		return
 	if frappe.flags.in_import:
 		return  # importing last year's invoices must not message last year's customers

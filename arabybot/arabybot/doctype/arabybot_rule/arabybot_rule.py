@@ -13,10 +13,12 @@ PHONE_NAMES = ("mobile", "phone", "cell_number", "whatsapp")
 class ArabyBotRule(Document):
 	def validate(self):
 		meta = frappe.get_meta(self.document_type)
-		if meta.istable or meta.issingle or self.document_type.startswith("ArabyBot "):
+		if meta.istable or meta.issingle or meta.module == "ArabyBot":
 			frappe.throw(_("{0} cannot be used here.").format(_(self.document_type)))
 		if self.event in ("Submit", "Cancel") and not meta.is_submittable:
-			frappe.throw(_("{0} is never submitted. Choose New or Value Change.").format(_(self.document_type)))
+			frappe.throw(
+				_("{0} is never submitted. Choose New or Value Change.").format(_(self.document_type))
+			)
 		if not self.phone_field and not phone.every(self.fixed_numbers, default_country()):
 			frappe.throw(_("Choose the phone field, or write a number with its country code."))
 		self.validate_fields(meta)
@@ -34,8 +36,8 @@ class ArabyBotRule(Document):
 		for field in used:
 			if not meta.get_field(field or ""):
 				frappe.throw(_("{0} has no field {1}.").format(_(self.document_type), field or "?"))
-		for path in filter(None, (self.phone_field, self.second_phone_field)):
-			if not text.is_known(self.document_type, path):
+		for path in (self.phone_field, self.second_phone_field):
+			if path and not text.is_known(self.document_type, path):
 				frappe.throw(_("{0} has no field {1}.").format(_(self.document_type), path))
 
 	def validate_values(self):

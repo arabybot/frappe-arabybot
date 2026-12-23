@@ -1,0 +1,130 @@
+ArabyBot Message,رسالة عربي بوت
+Status,الحالة
+Queued,في الدور
+Waiting,تنتظر المحاولة التالية
+Accepted,قبلها واتساب
+Sent,أُرسلت
+Delivered,وصلت
+Read,قُرئت
+Uncertain,غير مؤكدة
+Failed,لم تُرسل
+Not Sent,لم تُرسل لعدم وجود رقم
+To,إلى
+Error,الخطأ
+Rule,القاعدة
+Template,القالب
+Test message,رسالة تجربة
+Sent for,أُرسلت بخصوص
+Document,المستند
+Document name,رقم المستند
+Sent at,وقت الإرسال
+Tries,عدد المحاولات
+Next try,المحاولة التالية
+Details,التفاصيل
+Values,القيم
+Message number at ArabyBot,رقم الرسالة في عربي بوت
+Reference,المرجع
+ArabyBot Rule,قاعدة عربي بوت
+Name,الاسم
+Enabled,مفعّلة
+Send when,أرسل عند
+Submit,الاعتماد
+New,الإنشاء
+Value Change,تغيّر قيمة
+Cancel,الإلغاء
+Days Before,قبل التاريخ بأيام
+Days After,بعد التاريخ بأيام
+This field changes,الحقل الذي يتغيّر
+Days,عدد الأيام
+Before or after this date,التاريخ الذي نحسب منه
+Only when,فقط عندما
+Conditions,الشروط
+All of them must be true. Leave empty to send for every document.,يجب أن تتحقق كلها. اتركها فارغة لترسل لكل المستندات.
+Send to,أرسل إلى
+Phone number in,رقم الهاتف في
+"A phone field of the document, or of the customer, supplier or contact it links to.",حقل هاتف في المستند، أو في العميل أو المورد أو جهة الاتصال المرتبطة به.
+"When it is empty, use",وإن كان فارغًا فاستخدم
+Also these numbers,وهذه الأرقام أيضًا
+"One number on each line, for example your store keeper.",رقم في كل سطر، مثل أمين المخزن.
+Message,الرسالة
+WhatsApp template,قالب واتساب
+Text of the template,نص القالب
+More,المزيد
+Print format of {pdf_link},نموذج طباعة {pdf_link}
+Send once for each document,مرة واحدة لكل مستند
+The same rule never sends twice to the same number for the same document.,القاعدة نفسها لا ترسل مرتين إلى الرقم نفسه عن المستند نفسه.
+ArabyBot Rule Condition,شرط في قاعدة عربي بوت
+Field,الحقل
+Is,يكون
+contains,يحتوي على
+is set,له قيمة
+is not set,بلا قيمة
+Value,القيمة
+For a date you can write: today,في حقول التاريخ يمكنك كتابة: today (اليوم)
+ArabyBot Rule Value,قيمة في قاعدة عربي بوت
+Part,الجزء
+Body,النص
+Header,الرأس
+Button,الزر
+Variable,المتغير
+"Your own text with fields of the document in it, for example: Invoice {name}",نص من عندك وفيه حقول المستند، مثل: فاتورة {name}
+ArabyBot Settings,إعدادات عربي بوت
+Send WhatsApp messages,أرسل رسائل واتساب
+API key,مفتاح API
+Create it in the ArabyBot dashboard under Developer tools. It starts with abk_.,أنشئه من لوحة عربي بوت، من «أدوات المطورين». يبدأ بـ abk_.
+Send from,أرسل من
+"Only when your key has more than one WhatsApp number: the number to send from, with its country code.",فقط إن كان لمفتاحك أكثر من رقم واتساب: الرقم الذي ترسل منه، مع كود الدولة.
+Country of local numbers,دولة الأرقام المحلية
+"Completes numbers saved without a country code: with Egypt, 01001234567 becomes 201001234567.",يكمل الأرقام المحفوظة دون كود الدولة: مع مصر يصبح 01001234567 هو 201001234567.
+Hour of the daily reminders,ساعة التذكيرات اليومية
+"From 0 to 23, in the time zone of the site.",من 0 إلى 23، بتوقيت الموقع.
+Connection,الاتصال
+Key name,اسم المفتاح
+WhatsApp numbers,أرقام واتساب
+Templates read at,آخر قراءة للقوالب
+Last error,آخر خطأ
+Last day of reminders,آخر يوم للتذكيرات
+ArabyBot Template,قالب عربي بوت
+Name at WhatsApp,الاسم في واتساب
+Language,اللغة
+Status at WhatsApp,الحالة في واتساب
+Category,الفئة
+Text,النص
+Values it needs,القيم المطلوبة
+Save your API key in ArabyBot Settings first.,احفظ مفتاح API في إعدادات عربي بوت أولًا.
+Could not reach ArabyBot.,تعذّر الوصول إلى عربي بوت.
+ArabyBot did not answer in time.,لم يرد عربي بوت في الوقت المحدد.
+ArabyBot could not answer now (HTTP {0}).,لا يستطيع عربي بوت الرد الآن (HTTP {0}).
+WhatsApp stopped answering: the message may have arrived.,توقف واتساب عن الرد: قد تكون الرسالة وصلت.
+ArabyBot refused the request ({0}).,رفض عربي بوت الطلب ({0}).
+Send again,أرسلها من جديد
+This message may have arrived. Send it a second time?,قد تكون هذه الرسالة وصلت. هل ترسلها مرة ثانية؟
+Refresh the status,حدّث الحالة
+Only a message that failed can be sent again.,يمكن إعادة إرسال الرسالة التي لم تُرسل فقط.
+Try it on a document,جرّبها على مستند
+Messages,الرسائل
+Write your own text and put the document's fields in it. Click one to copy it:,اكتب النص الذي تريده وضع فيه حقول المستند. اضغط على أي حقل لنسخه:
+Link of the PDF,رابط ملف PDF
+"A field of a linked document works too, for example {customer.customer_group}. {pdf_link} opens the PDF for anyone who has the message.",يمكنك أيضًا استخدام حقل من مستند مرتبط، مثل {customer.customer_group}. الرابط {pdf_link} يفتح ملف PDF لكل من لديه الرسالة.
+The message,الرسالة كما ستصل
+Send it to your own number,أرسلها إلى رقمك أنت
+Nothing goes to the customer.,لن يصل شيء إلى العميل.
+Send the test,أرسل التجربة
+Sent. Look at your WhatsApp.,أُرسلت. انظر في واتساب.
+{0} cannot be used here.,لا يمكن استخدام {0} هنا.
+{0} is never submitted. Choose New or Value Change.,{0} لا يُعتمد في النظام. اختر الإنشاء أو تغيّر قيمة.
+"Choose the phone field, or write a number with its country code.",اختر حقل الهاتف، أو اكتب رقمًا مع كود الدولة.
+Choose the date the reminder is counted from.,اختر التاريخ الذي يُحسب منه التذكير.
+{0} has no field {1}.,{0} ليس فيه حقل باسم {1}.
+Write a value for {0} {1}.,اكتب قيمة لـ {0} {1}.
+This template is {0} at WhatsApp. Messages go out only after it is approved.,حالة هذا القالب في واتساب: {0}. لن تُرسل الرسائل إلا بعد الموافقة عليه.
+Write the number with its country code.,اكتب الرقم مع كود الدولة.
+The message was not sent,لم تُرسل الرسالة
+"Messages are WhatsApp templates approved by Meta, sent from your own number on ArabyBot.",الرسائل قوالب واتساب وافقت عليها ميتا، وتُرسل من رقمك أنت على عربي بوت.
+How to set it up,طريقة الإعداد
+Test and read templates,اختبر الاتصال واقرأ القوالب
+Connected. {0} templates read.,تم الاتصال، وقُرئ {0} من القوالب.
+Rules,القواعد
+The hour of the daily reminders is from 0 to 23.,ساعة التذكيرات اليومية من 0 إلى 23.
+ArabyBot said no,رفض عربي بوت الاتصال
+The document has no phone number that can be used.,ليس في المستند رقم هاتف صالح.

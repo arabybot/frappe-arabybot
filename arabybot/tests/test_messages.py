@@ -270,11 +270,15 @@ class TestMessages(MessageTestCase):
 		self.assertEqual(message.send_again(), "Accepted")
 
 	def test_a_refusal_says_why(self):
-		message = self.send_with((409, {"success": False, "error_code": "OPTED_OUT", "message_en": "Opted out."}))
+		message = self.send_with(
+			(409, {"success": False, "error_code": "OPTED_OUT", "message_en": "Opted out."})
+		)
 		self.assertEqual((message.status, message.error), ("Failed", "Opted out. [OPTED_OUT]"))
 
 	def test_an_account_that_ended_shows_in_the_settings(self):
-		self.send_with((402, {"success": False, "error_code": "SUBSCRIPTION_EXPIRED", "message_en": "It ended."}))
+		self.send_with(
+			(402, {"success": False, "error_code": "SUBSCRIPTION_EXPIRED", "message_en": "It ended."})
+		)
 		self.assertIn("It ended.", frappe.db.get_single_value("ArabyBot Settings", "last_error"))
 
 	def test_no_connection(self):
@@ -302,7 +306,10 @@ class TestMessages(MessageTestCase):
 		self.assertEqual(message.status, "Delivered")
 
 		message.db_set("status", "Sent")
-		self.api.statuses[1] = {"status": "failed", "error": {"meta_code": "131026", "meta_message": "Not on WhatsApp"}}
+		self.api.statuses[1] = {
+			"status": "failed",
+			"error": {"meta_code": "131026", "meta_message": "Not on WhatsApp"},
+		}
 		sending.refresh_statuses()
 		message.reload()
 		self.assertEqual((message.status, message.error), ("Failed", "Not on WhatsApp"))

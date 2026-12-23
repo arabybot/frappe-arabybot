@@ -13,7 +13,10 @@ from arabybot.api import ArabyBotError
 class ArabyBotMessage(Document):
 	def set_values(self, values: dict[tuple[str, str], str]):
 		self.values_json = json.dumps(
-			[{"part": part, "variable": variable, "value": value} for (part, variable), value in values.items()],
+			[
+				{"part": part, "variable": variable, "value": value}
+				for (part, variable), value in values.items()
+			],
 			ensure_ascii=False,
 			indent=1,
 		)

@@ -76,7 +76,13 @@ class MessageTestCase(TestCase):
 			frappe.db.delete(doctype)
 		self.settings = frappe.get_doc("ArabyBot Settings")
 		self.settings.update(
-			{"enabled": 1, "api_key": KEY, "default_country": "Egypt", "reminder_hour": 10, "last_reminders": None}
+			{
+				"enabled": 1,
+				"api_key": KEY,
+				"default_country": "Egypt",
+				"reminder_hour": 10,
+				"last_reminders": None,
+			}
 		)
 		self.settings.save()
 		self.settings.connect()

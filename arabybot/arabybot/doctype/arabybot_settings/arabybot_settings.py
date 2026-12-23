@@ -28,7 +28,8 @@ class ArabyBotSettings(Document):
 		except ArabyBotError as error:
 			frappe.throw(str(error), title=_("ArabyBot said no"))
 		numbers = "\n".join(
-			f"+{number.get('number')} {number.get('name') or ''}".strip() for number in me.get("numbers") or []
+			f"+{number.get('number')} {number.get('name') or ''}".strip()
+			for number in me.get("numbers") or []
 		)
 		self.db_set(
 			{
@@ -92,4 +93,6 @@ def refresh_templates():
 	except ArabyBotError as error:
 		frappe.db.set_single_value("ArabyBot Settings", "last_error", str(error), update_modified=False)
 	else:
-		frappe.db.set_single_value("ArabyBot Settings", "templates_read_at", now_datetime(), update_modified=False)
+		frappe.db.set_single_value(
+			"ArabyBot Settings", "templates_read_at", now_datetime(), update_modified=False
+		)

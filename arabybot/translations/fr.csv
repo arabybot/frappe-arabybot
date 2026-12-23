@@ -1,0 +1,130 @@
+ArabyBot Message,Message ArabyBot
+Status,Statut
+Queued,En file
+Waiting,En attente d'un nouvel essai
+Accepted,Acceptée
+Sent,Envoyée
+Delivered,Distribuée
+Read,Lue
+Uncertain,Incertaine
+Failed,Échouée
+Not Sent,Non envoyée
+To,À
+Error,Erreur
+Rule,Règle
+Template,Modèle
+Test message,Message d'essai
+Sent for,Envoyée pour
+Document,Document
+Document name,Nom du document
+Sent at,Envoyée le
+Tries,Essais
+Next try,Prochain essai
+Details,Détails
+Values,Valeurs
+Message number at ArabyBot,Numéro du message chez ArabyBot
+Reference,Référence
+ArabyBot Rule,Règle ArabyBot
+Name,Nom
+Enabled,Activée
+Send when,Envoyer lors de
+Submit,Validation
+New,Création
+Value Change,Changement d'une valeur
+Cancel,Annulation
+Days Before,Jours avant
+Days After,Jours après
+This field changes,Le champ qui change
+Days,Nombre de jours
+Before or after this date,Avant ou après cette date
+Only when,Seulement quand
+Conditions,Conditions
+All of them must be true. Leave empty to send for every document.,Toutes doivent être vraies. Laissez vide pour envoyer pour chaque document.
+Send to,Envoyer à
+Phone number in,Numéro de téléphone dans
+"A phone field of the document, or of the customer, supplier or contact it links to.","Un champ téléphone du document, ou du client, du fournisseur ou du contact qui lui est lié."
+"When it is empty, use","S'il est vide, utiliser"
+Also these numbers,Et aussi ces numéros
+"One number on each line, for example your store keeper.","Un numéro par ligne, par exemple celui de votre magasinier."
+Message,Message
+WhatsApp template,Modèle WhatsApp
+Text of the template,Texte du modèle
+More,Plus
+Print format of {pdf_link},Format d'impression de {pdf_link}
+Send once for each document,Une seule fois par document
+The same rule never sends twice to the same number for the same document.,La même règle n'envoie jamais deux fois au même numéro pour le même document.
+ArabyBot Rule Condition,Condition d'une règle ArabyBot
+Field,Champ
+Is,Est
+contains,contient
+is set,est rempli
+is not set,est vide
+Value,Valeur
+For a date you can write: today,"Pour une date, vous pouvez écrire : today (aujourd'hui)"
+ArabyBot Rule Value,Valeur d'une règle ArabyBot
+Part,Partie
+Body,Corps
+Header,En-tête
+Button,Bouton
+Variable,Variable
+"Your own text with fields of the document in it, for example: Invoice {name}","Votre propre texte avec des champs du document, par exemple : Facture {name}"
+ArabyBot Settings,Paramètres ArabyBot
+Send WhatsApp messages,Envoyer des messages WhatsApp
+API key,Clé API
+Create it in the ArabyBot dashboard under Developer tools. It starts with abk_.,"Créez-la dans le tableau de bord ArabyBot, dans les outils pour développeurs. Elle commence par abk_."
+Send from,Envoyer depuis
+"Only when your key has more than one WhatsApp number: the number to send from, with its country code.","Seulement si votre clé a plusieurs numéros WhatsApp : le numéro d'envoi, avec son indicatif."
+Country of local numbers,Pays des numéros locaux
+"Completes numbers saved without a country code: with Egypt, 01001234567 becomes 201001234567.","Complète les numéros sans indicatif : avec l'Égypte, 01001234567 devient 201001234567."
+Hour of the daily reminders,Heure des rappels quotidiens
+"From 0 to 23, in the time zone of the site.","De 0 à 23, dans le fuseau horaire du site."
+Connection,Connexion
+Key name,Nom de la clé
+WhatsApp numbers,Numéros WhatsApp
+Templates read at,Modèles lus le
+Last error,Dernière erreur
+Last day of reminders,Dernier jour des rappels
+ArabyBot Template,Modèle ArabyBot
+Name at WhatsApp,Nom chez WhatsApp
+Language,Langue
+Status at WhatsApp,Statut chez WhatsApp
+Category,Catégorie
+Text,Texte
+Values it needs,Valeurs attendues
+Save your API key in ArabyBot Settings first.,Enregistrez d'abord votre clé API dans les paramètres ArabyBot.
+Could not reach ArabyBot.,Impossible de joindre ArabyBot.
+ArabyBot did not answer in time.,ArabyBot n'a pas répondu à temps.
+ArabyBot could not answer now (HTTP {0}).,ArabyBot ne peut pas répondre maintenant (HTTP {0}).
+WhatsApp stopped answering: the message may have arrived.,WhatsApp a cessé de répondre : le message est peut-être arrivé.
+ArabyBot refused the request ({0}).,ArabyBot a refusé la demande ({0}).
+Send again,Renvoyer
+This message may have arrived. Send it a second time?,Ce message est peut-être arrivé. L'envoyer une seconde fois ?
+Refresh the status,Actualiser le statut
+Only a message that failed can be sent again.,Seul un message échoué peut être renvoyé.
+Try it on a document,Essayer sur un document
+Messages,Messages
+Write your own text and put the document's fields in it. Click one to copy it:,Écrivez votre propre texte et placez-y les champs du document. Cliquez sur un champ pour le copier :
+Link of the PDF,Lien du PDF
+"A field of a linked document works too, for example {customer.customer_group}. {pdf_link} opens the PDF for anyone who has the message.","Un champ d'un document lié convient aussi, par exemple {customer.customer_group}. {pdf_link} ouvre le PDF à toute personne qui a le message."
+The message,Le message
+Send it to your own number,L'envoyer à votre propre numéro
+Nothing goes to the customer.,Rien n'est envoyé au client.
+Send the test,Envoyer l'essai
+Sent. Look at your WhatsApp.,Envoyé. Regardez votre WhatsApp.
+{0} cannot be used here.,{0} ne peut pas être utilisé ici.
+{0} is never submitted. Choose New or Value Change.,{0} n'est jamais validé. Choisissez Création ou Changement d'une valeur.
+"Choose the phone field, or write a number with its country code.","Choisissez le champ téléphone, ou écrivez un numéro avec son indicatif."
+Choose the date the reminder is counted from.,Choisissez la date à partir de laquelle le rappel est compté.
+{0} has no field {1}.,{0} n'a pas de champ {1}.
+Write a value for {0} {1}.,Écrivez une valeur pour {0} {1}.
+This template is {0} at WhatsApp. Messages go out only after it is approved.,Ce modèle est {0} chez WhatsApp. Les messages ne partent qu'après son approbation.
+Write the number with its country code.,Écrivez le numéro avec son indicatif.
+The message was not sent,Le message n'a pas été envoyé
+"Messages are WhatsApp templates approved by Meta, sent from your own number on ArabyBot.","Les messages sont des modèles WhatsApp approuvés par Meta, envoyés depuis votre propre numéro sur ArabyBot."
+How to set it up,Comment le configurer
+Test and read templates,Tester et lire les modèles
+Connected. {0} templates read.,Connecté. {0} modèles lus.
+Rules,Règles
+The hour of the daily reminders is from 0 to 23.,L'heure des rappels quotidiens va de 0 à 23.
+ArabyBot said no,ArabyBot a refusé la connexion
+The document has no phone number that can be used.,Le document n'a pas de numéro de téléphone utilisable.
