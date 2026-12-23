@@ -1,0 +1,53 @@
+{
+ "actions": [],
+ "creation": "2026-12-23 09:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "field",
+  "operator",
+  "value"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fieldname": "field",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Field",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "default": "=",
+   "fieldname": "operator",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Is",
+   "options": "=\n!=\n>\n>=\n<\n<=\ncontains\nis set\nis not set",
+   "reqd": 1
+  },
+  {
+   "columns": 4,
+   "depends_on": "eval:![\"is set\", \"is not set\"].includes(doc.operator)",
+   "description": "For a date you can write: today",
+   "fieldname": "value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Value"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-23 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ArabyBot",
+ "name": "ArabyBot Rule Condition",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

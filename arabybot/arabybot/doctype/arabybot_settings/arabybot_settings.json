@@ -1,0 +1,122 @@
+{
+ "actions": [],
+ "creation": "2026-12-23 09:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "api_key",
+  "send_from",
+  "column_break_1",
+  "default_country",
+  "reminder_hour",
+  "status_section",
+  "connected_as",
+  "numbers",
+  "column_break_2",
+  "templates_read_at",
+  "last_error",
+  "last_reminders"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Send WhatsApp messages"
+  },
+  {
+   "description": "Create it in the ArabyBot dashboard under Developer tools. It starts with abk_.",
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "API key",
+   "length": 200
+  },
+  {
+   "description": "Only when your key has more than one WhatsApp number: the number to send from, with its country code.",
+   "fieldname": "send_from",
+   "fieldtype": "Data",
+   "label": "Send from"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Completes numbers saved without a country code: with Egypt, 01001234567 becomes 201001234567.",
+   "fieldname": "default_country",
+   "fieldtype": "Link",
+   "label": "Country of local numbers",
+   "options": "Country"
+  },
+  {
+   "default": "10",
+   "description": "From 0 to 23, in the time zone of the site.",
+   "fieldname": "reminder_hour",
+   "fieldtype": "Int",
+   "label": "Hour of the daily reminders",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Connection"
+  },
+  {
+   "fieldname": "connected_as",
+   "fieldtype": "Data",
+   "label": "Key name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "numbers",
+   "fieldtype": "Small Text",
+   "label": "WhatsApp numbers",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "templates_read_at",
+   "fieldtype": "Datetime",
+   "label": "Templates read at",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_error",
+   "fieldtype": "Small Text",
+   "label": "Last error",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_reminders",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Last day of reminders",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-23 09:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ArabyBot",
+ "name": "ArabyBot Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
