@@ -128,7 +128,7 @@ class TestMessages(MessageTestCase):
 	def test_no_number_is_written_down_and_not_sent(self):
 		self.rule()
 		with self.queue():
-			self.invoice(mobile="no phone")
+			self.invoice(mobile="")
 		self.assertEqual(self.api.sent, [])
 		message = self.only_message()
 		self.assertEqual(message.status, "Not Sent")

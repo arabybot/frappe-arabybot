@@ -103,9 +103,20 @@ jobs:
           CI: "Yes"
       - name: Run the tests
         working-directory: /home/runner/frappe-bench
-        run: bench --site test_site run-tests --app arabybot
+        run: bench --site test_site run-tests --app arabybot 2>&1 | tee ~/tests.log
+        shell: bash
         env:
           CI: "Yes"
+      - name: What failed
+        if: failure()
+        run: |
+          {
+            echo "### ${{ matrix.erpnext && 'ERPNext' || 'Frappe' }} ${{ matrix.frappe }}"
+            echo '```'
+            sed -E 's/\x1b\[[0-9;]*m//g' ~/tests.log \
+              | grep -E '^ *(ERROR|FAIL)|^ *File .*/arabybot/tests/|^[A-Za-z_.]*(Error|Exception|Failed)\b.*' | cut -c1-300 | uniq | head -80
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Migrate, then remove the app
         working-directory: /home/runner/frappe-bench
         run: |
